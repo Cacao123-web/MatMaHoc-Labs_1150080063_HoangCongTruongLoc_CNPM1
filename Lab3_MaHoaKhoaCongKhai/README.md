@@ -4,7 +4,7 @@
 **Họ và tên:** Hoàng Công Trường Lộc  
 **MSSV:** 1150080063  
 **Lớp:** CNPM1
-
+LINK YTB : https://youtu.be/YouukyJoTNs
 ## 1. Giới thiệu
 
 Bài thực hành LAB 3 tập trung tìm hiểu và xây dựng các chương trình ứng dụng mật mã khóa công khai, mã hóa dữ liệu, hệ mã lai và chữ ký số.
