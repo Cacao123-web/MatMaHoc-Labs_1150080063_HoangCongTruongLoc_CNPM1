@@ -4,6 +4,7 @@
 **Họ và tên:** Hoàng Công Trường Lộc  
 **MSSV:** 1150080063  
 **Lớp:** CNPM1
+LINKYTB https://youtu.be/Y-EtvfJ2s5k
 
 ## 1. Giới thiệu
 
