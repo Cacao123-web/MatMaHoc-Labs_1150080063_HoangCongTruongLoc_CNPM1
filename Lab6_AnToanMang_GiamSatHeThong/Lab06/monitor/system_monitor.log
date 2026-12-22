@@ -1,0 +1,9 @@
+2026-12-22 17:13:38,291 Sample 1 | CPU=10.2% | Memory=67.1% | Disk=36.1%
+Network: sent=813985810 received=3907957524 bytes
+Processes: 0:System Idle Process, 4:System, 184:Registry, 288:conhost.exe, 524:postgres.exe
+2026-12-22 17:13:49,300 Sample 2 | CPU=3.9% | Memory=66.2% | Disk=36.1%
+Network: sent=813996839 received=3907992251 bytes
+Processes: 0:System Idle Process, 4:System, 184:Registry, 288:conhost.exe, 656:smss.exe
+2026-12-22 17:14:00,308 Sample 3 | CPU=8.7% | Memory=65.8% | Disk=36.1%
+Network: sent=814002944 received=3908030527 bytes
+Processes: 0:System Idle Process, 4:System, 184:Registry, 288:conhost.exe, 656:smss.exe
