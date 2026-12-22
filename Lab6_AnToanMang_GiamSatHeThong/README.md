@@ -5,6 +5,7 @@
 - MSSV: 1150080063
 - Lớp: CNPM1
 - Học phần: Thực hành Bảo mật thông tin nâng cao
+- LINKYTB : https://youtu.be/c8J3SKAMHGU
 
 ## Nội dung thực hành
 
